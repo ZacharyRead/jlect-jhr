@@ -243,6 +243,8 @@ var kanji = [
   ['舞', 'VHHVVVH3V2HVHV', 2],
   ['舞', '3HHVVVVH3V2HVVH', 2],
   ['舞', 'VHHVVVVH3V2HV3H', 1],
+  ['舞', '3HVVVVHH3VHHVHV', 2],
+  ['舞', '3HHVVVVH3V2HVHV', 1],
   ['男', 'V2HHV23', 1],
   ['男', 'V2VHH23', 1],
   ['男', 'V2HVH23', 1],
@@ -286,6 +288,7 @@ var kanji = [
   ['爽', 'HV2H2323232', 0],
   ['爽', 'H32323232V2', 0],
   ['熊', 'V2VVHH32323222', 2],
+  ['熊', 'V2V2HH32323222', 2],
   ['痩', 'VHVV3VHHHV32', 1],
   ['痩', 'VHV23V2HHVV2', 1],
   ['崖', 'VHVHVHVHHVH', 0],
@@ -1410,6 +1413,9 @@ var kanji = [
   ['思', 'V2HVH3H22', 1],
   ['思', 'V2VHH3222', 1],
   ['池', '2H3HV2', 1],
+  ['池', '2H3HVV', 1],
+  ['池', '2232V2', 2],
+  ['池', '2232VV', 2],
   ['祖', 'VV2VV2HHH', 1],
   ['治', '223V2V2H', 1],
   ['浜', '223HVHVH32', 0],
@@ -1442,6 +1448,8 @@ var kanji = [
   ['驫', 'VHVHH2VV22VHVHH2VV22VHVHH2VV22', 3],
   ['驫', 'HVHHV23222HVHHV23222HVHHV23222', 3],
   ['麁', '32VH3HVVHH2H2', 1],
+  ['麁', '322HVVVHHH2H2', 5],
+  ['麁', '32HHVVVHH3232', 2],
   ['粗', 'VVHV32VVHHH', 0],
   ['粗', '23HV32VVHHH', 0],
   ['疏', '2VHVHVH223V2', 2],
@@ -1498,6 +1506,7 @@ var kanji = [
   ['野', 'V2HHVH3222V', 3],
   ['野', 'V2HHVHH222V', 3],
   ['野', 'V2HHVH322HV', 3],
+  ['野', 'V2HHHVH2H2V', 3],
   ['唐', 'VH32HHVV2H', 0],
   ['唐', 'VHV2HVHV2H', 1],
   ['广', 'VHV', 0],
@@ -1865,6 +1874,7 @@ var kanji = [
   ['随', 'VVVHVVVHH22', 7],
   ['随', 'VVH3V2HHV2', 7],
   ['随', 'VVVHVVVHH2VH', 6],
+  ['随', '2VVH3V2HH2VH', 3],
   ['隨', 'VVVH3HVHV2HHVVVH', 2],
   ['隨', 'VVHV2VHVVHH22H', 5],
   ['阡', '2VV3HV', 2],
@@ -2015,6 +2025,7 @@ var kanji = [
   ['裾', 'V32V2HVHVV2H', 3],
   ['裾', 'V332V2H3HV22H', 2],
   ['裾', 'VV23V2H3HVV2H', 2],
+  ['裾', 'VVV322HVHVV2H', 2],
   ['普', 'V3H23VVHV2HH', 0],
   ['普', '23HVV23HV2HH', 0],
   ['普', 'VVHVVVVHV2HH', 0],
@@ -2152,6 +2163,7 @@ var kanji = [
   ['鵷', 'VVH3V22V32HHHVV222', 5],
   ['莊', 'HVV2VH3HVH', 0],
   ['莊', 'HVVV2H3HVH', 0],
+  ['莊', 'HVV2VHVHVH', 0],
   ['其', 'HVVHHH32', 0],
   ['其', 'VVHHHH32', 0],
   ['為', '23HVVH3H33V2', 0],
@@ -2177,6 +2189,7 @@ var kanji = [
   ['手', '3VHH', 0],
   ['手', 'HVHH', 0],
   ['龍', 'VH23HV2HHH2H2HHH', 0],
+  ['龍', 'VHV3HV2HHH2H2HHH', 2],
   ['龒', 'VH23HV2HHH2H2HHHHHV32', 0],
   ['鑑', '3HHHV23HVHVHHVH3HHV2VVH', 0],
   ['鑑', '3HHHV233VHVHHVH3HHV2VVH', 0],
@@ -2270,6 +2283,7 @@ var kanji = [
   ['勘', 'HVVHHH3H2V2V', 0],
   ['勘', 'HVVHHH3H2VV', 0],
   ['勘', 'HVVHHH3H22V', 0],
+  ['勘', 'HVVHHH322VV', 2],
   ['写', 'VHH2H', 1],
   ['写', 'VHHVHH3', 1],
   ['締', 'VV2V32VH23V2V2V', 0],
@@ -2385,6 +2399,7 @@ var kanji = [
   ['積', '2V32HVHHV2HHH32', 1],
   ['積', '3HV3HHVHHV23H332', 0],
   ['積', '3HV32HVHHV2HH32', 0],
+  ['積', '3HV3HHHVHV2HHH32', 0],
   ['抉', 'HV3HVH32', 0],
   ['抉', 'HV3HVH2', 0],
   ['抉', 'HV32HV2', 0],
@@ -2418,6 +2433,7 @@ var kanji = [
   ['西', 'HV232H', 0],
   ['西', 'HV2V2H', 0],
   ['要', 'HVHVVH23H', 1],
+  ['要', 'HVVVHHV3H', 1],
   ['號', 'V2HHVVHVHH232', 4],
   ['號', 'V2HHVHVHVH232', 3],
   ['號', 'V2HHVVHHVH232', 3],
@@ -2597,6 +2613,7 @@ var kanji = [
   ['富', 'VVHHVVV2VHH', 0],
   ['冨', 'VHHV2HV2VHH', 0],
   ['冨', 'VVHHV2HV2VHH', 0],
+  ['冨', 'VHHVHHV2VHH', 0],
   ['認', '2HHHV2HV32V222', 0],
   ['認', 'VHHHV2HV32V222', 0],
   ['認', 'HHHHV2HV32V222', 0],
@@ -2751,6 +2768,7 @@ var kanji = [
   ['遣', 'V2HVHV2HHH2VH', 4],
   ['遣', 'V2HVHV2HHH22', 5],
   ['遣', 'V2VHV2H2H2VH', 3],
+  ['遣', 'V2HVH2HV2H2VH', 3],
   ['遣', 'V2VHV2H2H22', 4],
   ['踏', 'V2HHVVHVV32V2HH', 1],
   ['踏', 'V2HVHVHVV3HV2HH', 1],
@@ -3012,6 +3030,8 @@ var kanji = [
   ['聀', 'HVHH3VH232', 0],
   ['聀', 'HVHHHVH232', 0],
   ['軄', '3VVHH33VH23HV2HHV32', 0],
+  ['軄', '3V2HHH3VH2VHV2HH223', 0],
+  ['軄', '3VVHHH3VH23HV2HH223', 0],
   ['宿', 'VVH3VH3V2HH', 0],
   ['宿', 'VVH3VHVV2HH', 0],
   ['尼', '2H332', 0],
@@ -3259,6 +3279,7 @@ var kanji = [
   ['擑', 'HVHV2HHVHH3VHV32', 0],
   ['擑', 'V180HV2HHVHH3VHV32', 0],
   ['侌', '32H2HH22', 1],
+  ['侌', '32HVHH32', 2],
   ['隂', 'VVV32VHHHH22', 3],
   ['隂', 'VV32VHHHH22', 3],
   ['隂', 'VV32HVHHHV2', 4],
@@ -3501,6 +3522,7 @@ var kanji = [
   ['紙', 'VV2V32HVH2', 2],
   ['紙', 'VV2V323VH2', 2],
   ['紙', 'V32V323VH2', 2],
+  ['紙', '3V2V323V32H', 2],
   ['触', '32V2VHHV2HV32', 2],
   ['触', '32V2VHHV2HVH2', 2],
   ['触', '3HVVVHHVHHVH2', 2],
@@ -3561,6 +3583,7 @@ var kanji = [
   ['俢', '3V3H32333', 0],
   ['序', 'VHV22HV', 2],
   ['序', 'VHV2H2V', 2],
+  ['序', 'VH3222V', 2],
   ['癒', 'VHV2332HV2HHVV3222', 1],
   ['癒', '23VHV32HV2HHVV3H22', 1],
   ['癒', 'VHV233HHV2HHVV3H22', 1],
@@ -3729,6 +3752,7 @@ var kanji = [
   ['培', 'HV3VHV3HV2H', 0],
   ['培', 'HV3VH2VHV2H', 0],
   ['度', 'VHVHVVH32', 1],
+  ['度', 'VHVH2VV2', 3],
   ['聒', 'HVHH3V3HVV2H', 0],
   ['聒', 'HVHHHV3HVV2H', 0],
   ['犇', '3HHV3HHV3HHV', 0],
@@ -3792,6 +3816,7 @@ var kanji = [
   ['叔', 'HVHVVV2', 1],
   ['叔', 'HVHV322', 1],
   ['叔', 'HVHV32V2', 1],
+  ['叔', 'HHV32V2', 1],
   ['娯', 'V3HV2H2H32', 1],
   ['呉', 'V2H2H32', 1],
   ['乏', '3VV3H', 1],
@@ -3858,6 +3883,7 @@ var kanji = [
   ['息', 'VV2HHH3222', 0],
   ['恭', 'HHV2V322', 1],
   ['恭', 'HVVH32V322', 1],
+  ['恭', 'HVVH323VH2', 1],
   ['恭', 'HVVHV322', 0],
   ['哀', 'VHV2H3232', 0],
   ['哀', 'VHV2H3VH32', 1],
@@ -3907,6 +3933,7 @@ var kanji = [
   ['尽', '2HV222', 0],
   ['魂', '2HV23V2VHH3H2', 1],
   ['魂', 'HHV23V2VHH3222', 3],
+  ['魂', 'HHV23V2VHH32V2', 2],
   ['誇', '2HHHV2HH32HHV', 1],
   ['誇', 'HHHHV2HH32HHV', 1],
   ['誇', 'VHHHV2HH32HHV', 1],
@@ -3933,6 +3960,7 @@ var kanji = [
   ['阜', '3V2H2HHV', 1],
   ['阜', 'VV2H2HHV', 1],
   ['阜', '3HHH2HV', 0],
+  ['阜', '3VHH2HHV', 0],
   ['懈', 'VV232VVVHH233HHV', 2],
   ['懈', 'VVV32VVVHH233HHV', 2],
   ['懈', '32V3VVVVHH233HHV', 2],
@@ -4015,6 +4043,7 @@ var kanji = [
   ['詢', 'HHHHV2H32V2HH', 1],
   ['詰', '2HHHV2HHVHV2H', 0],
   ['詰', 'HHHHV2HHVHV2H', 0],
+  ['詰', '2HHHVHHHVHV2H', 0],
   ['誠', '2HHHV2HVHV232', 0],
   ['誠', '2HHHV2HH32232', 1],
   ['詩', '2HHHV2HHVHH32', 0],
@@ -4147,6 +4176,7 @@ var kanji = [
   ['諭', '2HHHV2H32HV2HHVV', 0],
   ['諭', 'HHHHV2H32HV2HHVV', 0],
   ['諭', 'VHHHV2H32HV2HHVV', 0],
+  ['諭', '2HHHV2H32HVVHHVV', 0],
   ['頭', 'HV2H23HH3V2HHH32', 0],
   ['頭', 'HV2H2V3H3V2HHH32', 0],
   ['頭', 'HV2H2VHH3V2HHH32', 0],
@@ -4818,6 +4848,7 @@ var kanji = [
   ['淫', '223H2223HVH', 0],
   ['淫', '22VH3223HVH', 0],
   ['淫', '2H3H322HHVH', 0],
+  ['淫', '22V3H23HVH', 0],
   ['奄', 'H32V2HH2', 0],
   ['奄', 'H32V2HHV', 0],
   ['奄', 'VH32V2HH2', 0],
@@ -4829,6 +4860,7 @@ var kanji = [
   ['盲', 'VHHV2HHH', 0],
   ['並', '23HVV23H', 0],
   ['並', '23H23VVH', 0],
+  ['並', '23HVV2VH', 0],
   ['拝', 'H3VHHHHV', 0],
   ['拝', 'VH3HHHHV', 0],
   ['拝', 'HHVHHHHV', 0],
@@ -4882,6 +4914,7 @@ var kanji = [
   ['額', 'VVH332V2HH3V2HHH32', 1],
   ['難', 'HVVV2VHHH323V3HVHHH', 0],
   ['鎌', '32HHV23H23H2HHVV32', 1],
+  ['鎌', '32HHV2VH23H2HHVV32', 1],
   ['観', '3HVH3V3HVHHHVVHHH32', 0],
   ['観', '3H3HV3HVHHHVVHHH32', 0],
   ['藤', 'HVVVVHH23H3H2VV32', 2],
@@ -4950,6 +4983,7 @@ var kanji = [
   ['薄', 'HVV223VHHV2VHHHV2', 0],
   ['興', 'V2HV2H3VHHVHHH32', 0],
   ['膨', 'VVHHHVHV2H23H333', 1],
+  ['膨', 'VVHHHVHV2HVVH333', 1],
   ['縦', '2V2V3233V23HVHV2', 2],
   ['縫', 'VV2V323V2HHHV2VH', 4],
   ['縛', 'V22V32HVV2HH2HV2', 2],
@@ -5069,6 +5103,7 @@ var kanji = [
   ['恨', '3V22HHV32', 0],
   ['恨', '3VV2HHV32', 0],
   ['恨', 'VV22HHV32', 0],
+  ['恨', 'V322HHV32', 1],
   ['冒', 'V2HHV2HHH', 0],
   ['冠', 'VHHHV2HV2', 1],
   ['則', 'V2HHH32VV', 0],
@@ -5124,6 +5159,7 @@ var kanji = [
   ['悩', '3V22223322V', 0],
   ['費', 'HH2VVV2HHH3H', 2],
   ['費', 'HVHHV3VVHH32', 2],
+  ['費', 'HH2VVV2HHH32', 2],
   ['穂', '3HV3HHV2HVH3222', 1],
   ['穂', '3HV32HVV2HH3222', 1],
   ['憎', 'VVV23V2VHHV2HH', 0],
@@ -5214,6 +5250,8 @@ var kanji = [
   ['癆', '23VHV32323232VH23', 1],
   ['癆', '23VH332323232VH23', 1],
   ['癆', '23VH333323332VH23', 1],
+  ['癆', 'VHV2333V23332VH2V', 1],
+  ['癆', '23VHV33323332VH23', 1],
   ['慘', 'VVVV2V22232333', 3],
   ['慘', '32VV2V22232333', 3],
   ['慘', '3V2V2V22232333', 3],
@@ -5297,6 +5335,7 @@ var kanji = [
   ['蹊', 'V2HVH23H22VV2H32', 2],
   ['儜', '3VVVH3222VHVVHH3', 2],
   ['儜', '3VVVH3222VHVVHHV', 2],
+  ['儜', '3VVVH3222V2VVHH3', 2],
   ['営', '223VHV2H3V2H', 0],
   ['営', '2232HVHH3VHH', 0],
   ['鷽', '3232HVHHVHHVH3V2HHH23222', 0],
@@ -5337,6 +5376,8 @@ var kanji = [
   ['艤', '3VV2VH23HHVH3HV3232', 0],
   ['艤', '3V22HV23HVHH3HV3232', 0],
   ['艤', '3V22HV2VHVHH3HV3232', 0],
+  ['艤', '3VV22H23HHVH3H2VH23', 1],
+  ['艤', '3VVVHV23HVHH3HV3223', 1],
   ['艀', '3VV2VHH3222VH', 2],
   ['艀', '3VV2VH32223H', 2],
   ['舲', '3VV2VH32H2V', 0],
@@ -5364,6 +5405,7 @@ var kanji = [
   ['黭', 'V2VVVHHH322232HVHHHVV', 0],
   ['叀', 'HVV2HHV2', 2],
   ['叀', 'HV2VHH22', 1],
+  ['叀', 'HV2HHVV2', 1],
   ['卓', 'VHV2HHHV', 0],
   ['卓', 'HVV2HHHV', 0],
   ['翰', 'HVV2HHHV3H233V33', 0],
@@ -5656,6 +5698,7 @@ var kanji = [
   ['鬻', '2H223HV3H2H2HVHHVH3HHV', 2],
   ['鬻', '23HV3H2H22H2HVHHV3HHV', 3],
   ['鬻', '23HV322HV2HVHV2HV232HV', 5],
+  ['鬻', '2HV23HV322HVHVHHV232HV', 5],
   ['褎', 'VH3VHH3HV323V332', 0],
   ['鏉', '32HHV2V3HHVV2H323232', 1],
   ['鏉', '32HHV2V3HV2HV323232', 1],
@@ -5758,6 +5801,8 @@ var kanji = [
   ['趣', 'HHVH3HHVHH3VV2', 1],
   ['贗', 'HV3V3V2HHH23222V2HHH32', 2],
   ['贗', 'H33VV2HHVH23222V2HHH32', 1],
+  ['贗', 'HV3V32HHH232H2V2HHH32', 1],
+  ['贗', 'HV3VVHHHH23V22V2HHH32', 1],
   ['逗', 'HV2H23H22VH', 3],
   ['櫓', '3HV3232V2HVH3222V2HH', 1],
   ['櫓', 'HV323HV2HHV3222V2HH', 1],
@@ -5773,6 +5818,7 @@ var kanji = [
   ['蘑', 'HVVVVHHV32HVHHH322H', 0],
   ['蘑', 'HVVVH3HV3HHV32H3V2H', 0],
   ['蘑', 'HVV2HVHV32HV32H3V2H', 0],
+  ['蘑', 'HVVVHVHV32HV32H3V2H', 0],
   ['孁', 'HV2VHHHHV2HV2HV2H23H', 1],
   ['孁', 'HV2VHHHHV2HV2HV2HHV3', 1],
   ['懡', '3V2VHVHV32HV32VV2', 2],
@@ -5790,6 +5836,7 @@ var kanji = [
   ['醶', 'HVVV2HH32V2HV2H3232', 1],
   ['醶', 'HVVVVHH32V2HV2HVH32', 1],
   ['醶', 'HVVVVHH32V2HV2H3H32', 1],
+  ['醶', 'HV2V2HH32HV2HV2H3232', 0],
   ['𠂉', '3H', 0],
   ['丂', 'HV', 1],
   ['丏', 'HVVVH', 0],
@@ -6635,6 +6682,7 @@ var kanji = [
   ['謎', 'VHHHV2H23HV3222VH', 1],
   ['鍋', '32HHV2VHV2VHV222H', 0],
   ['寡', 'VVHH3VHHHH3223', 0],
+  ['寡', 'VVHH3V2HHH3223', 1],
   ['軟', 'HV2HHHV3232', 1],
   ['難', 'HVVHVHHHHV23V3HVHHH', 0],
   ['貳', 'HHHV2HHH3222', 0],
@@ -6734,6 +6782,7 @@ var kanji = [
   ['扉', 'HHH3VHH33HHV', 1],
   ['扉', '3HVH3HHHVHHV', 1],
   ['碑', 'H3V2H3V2VHH3HV', 0],
+  ['碑', 'H3V2H3V2VHH2V', 1],
   ['埼', 'HV3H3HHV2HV', 0],
   ['備', '3VHVVH3V2VHH', 0],
   ['微', '33VV2VH323H32', 0],
@@ -7094,6 +7143,7 @@ var kanji = [
   ['條', '3VV3V2HV32', 1],
   ['條', '3VV323HV32', 1],
   ['狀', 'VHVHVH2VH', 0],
+  ['狀', '2VHVHH32', 0],
   ['乘', '3HVHV33232', 1],
   ['乘', '3HHV332V32', 1],
   ['乘', '3HHVHH3232', 0],
@@ -7187,6 +7237,7 @@ var kanji = [
   ['巢', 'VVVVHVHHHV32', 3],
   ['曾', '32VHV23HV2HH', 0],
   ['曾', '32VH23VHV2HH', 0],
+  ['曾', '32V2V23HV2HH', 0],
   ['瘦', 'VHV233HHV2HHV2', 2],
   ['裝', '2VHVHVHVH3232', 0],
   ['裝', 'V2HVHVHVH3232', 1],
@@ -7230,6 +7281,7 @@ var kanji = [
   ['帶', 'H3VVH2VHV2V', 0],
   ['滯', '22VH3VVH2VHV2V', 0],
   ['滯', 'VVVH3VVH2VHV2V', 0],
+  ['滯', '223H32V2VHV2V', 1],
   ['臺', 'HVHVHHVHH22HVH', 1],
   ['臺', 'HVHVHHVHHV2HVH', 1],
   ['瀧', '223VH23HVVHHVH2H2HHH', 0],
@@ -7241,6 +7293,7 @@ var kanji = [
   ['擔', 'HVH3HHV322HHHV2H', 3],
   ['擔', 'HVH3HHV32HHHHV2H', 3],
   ['單', 'V2HV2HV2HHHV', 0],
+  ['單', 'V2HV2HV2VHHH', 0],
   ['膽', 'VVHH3HHV322HHHV2H', 2],
   ['膽', 'VVHH3HHV32HHHHV2H', 2],
   ['膽', 'VVHH3HHV3H2HHHVHH', 1],
@@ -7303,7 +7356,9 @@ var kanji = [
   ['鐵', '32HHV2VHHVHV2HHVHH223', 0],
   ['鐵', '32HHV23HHVHV2HHVHH232', 0],
   ['鐵', '32HHVH3HHVHVHHHVHH223', 0],
+  ['鐵', '32HHVV3HHVHVHHHHVH223', 0],
   ['裁', 'HVHVH3V32232', 0],
+  ['裁', 'HVHVH323223H', 0],
   ['債', '3VHVHHV2HHH32', 0],
   ['債', '3VHHVHV2HHH32', 0],
   ['催', '3VVHV3V3HVHHH', 1],
@@ -7442,6 +7497,7 @@ var kanji = [
   ['属', '2HV3V2HV2VH2', 0],
   ['続', 'VV2V32HVH32', 0],
   ['続', 'VV2V32HVHV232', 3],
+  ['続', 'VV2V32HVHVH3V', 3],
   ['戴', 'HVHVHVHHHVVH32232', 0],
   ['伎', '3VHVV2', 0],
   ['寛', 'VVHHVVV2HHH32', 0],
@@ -7612,6 +7668,7 @@ var kanji = [
   ['齋', 'VH2V23V3V2VHHV32V', 0],
   ['齋', 'VH2323V3V23VHHV32', 2],
   ['劑', 'VH2V23V3V2VHHVVV', 0],
+  ['劑', 'VH23V3332VHHVVV', 0],
   ['碎', 'H3V2HVH3232VH', 0],
   ['碎', 'H3V2HVH3232HV', 0],
   ['碎', 'H3V2HHV3232HV', 0],
@@ -7657,6 +7714,7 @@ var kanji = [
   ['篭', '3H23H3VH23HV2HH2', 0],
   ['智', '3HHV2V2HV2HH', 0],
   ['猪', '3V3HVH3V2HH', 0],
+  ['猪', 'V33HVH3V2HH', 1],
   ['窪', 'VVH32H23HVHHVH', 1],
   ['苑', 'HVV3VH22', 3],
   ['梓', 'HV3HVH23HHV', 0],
@@ -7900,6 +7958,9 @@ var kanji = [
   ['娪', 'V3HH32HV2H', 1],
   ['烛', '23V2VHHV32', 0],
   ['烛', '23V2VHHVH2', 0],
+  ['烛', '23V2V2HVH2', 0],
+  ['烛', '23V2V2HVHV', 0],
+  ['烛', 'V223V2HVH2', 0],
   ['岪', 'VHVHH2VV', 0],
   ['譙', '2HHHV2H3V3HVHHHV222', 0],
   ['譙', 'HHHHV2H3V3HVHHHV222', 0],
@@ -7988,6 +8049,7 @@ var kanji = [
   ['邸', '3VH2HVVV', 2],
   ['偧', '3VH323V23V2', 2],
   ['珖', 'HVHHV23H32', 0],
+  ['珖', 'HHVHV23H32', 0],
   ['茆', 'HVV3VV2V', 2],
   ['胔', 'HVVH32V23232', 2],
   ['凛', '23VHV2V2HHHHV32', 2],
@@ -8017,6 +8079,7 @@ var kanji = [
   ['濆', '223HVHVVV2HHH32', 0],
   ['詀', '2HHHVHHHVV2H', 1],
   ['耑', 'VHVHVV2VV', 0],
+  ['耑', 'VHVH3V2VV', 0],
   ['紘', 'VV2V32HVV2', 4],
   ['蚝', 'VHHV323HH2', 0],
   ['葶', 'HVVVHVHHVHHV', 0],
@@ -8030,6 +8093,8 @@ var kanji = [
   ['畋', 'V2VHH3H32', 0],
   ['蕝', 'HVVVV2V32VHHVH2', 3],
   ['噏', 'V2H32HVHH233233', 0],
+  ['噏', 'V2H32HVHH233V33', 0],
+  ['噏', 'V2H32HV2HV33V33', 2],
   ['緥', 'VV2V323V2HHHV3H', 2],
   ['妕', 'V3HV2HV', 1],
   ['鵅', 'VV2V2H32HHH23222', 2],
@@ -8134,6 +8199,9 @@ var kanji = [
   ['臍', 'VVHHVH2323V3V23VHH', 2],
   ['臍', 'VVHHVHH3V2V2VVVHH', 2],
   ['臍', 'V2HHVHH32VV32VVHH', 3],
+  ['臍', 'V2HHVH232VV2VVHH', 3],
+  ['臍', 'VVHHVH23VV3233HHV', 3],
+  ['臍', 'VVHHVH23VV3322VHHV', 3],
   ['唖', 'V2HHVHHVVH', 0],
   ['啞', 'V2HHVH22HVH', 0],
   ['啞', 'V2HHVHV2HVH', 0],
@@ -8497,8 +8565,10 @@ var kanji = [
   ['迂', 'HHV22', 3],
   ['蜘', 'V2HV32VHHV2V2H', 1],
   ['蛛', 'VHHV32VHHV32', 0],
+  ['蛛', 'V2HVH23HHV32', 1],
   ['礫', 'H3V2HVV23V2HHVV2HV3H', 4],
   ['橙', 'HV3HV2332HV2H23H', 1],
+  ['橙', 'HV3H32332HV2H23H', 1],
   ['祠', 'HHV322HV2H', 1],
   ['祠', 'HHV3V2HV2H', 1],
   ['祠', 'HHV32VHV2H', 1],
@@ -8702,6 +8772,7 @@ var kanji = [
   ['誒', '2HHHV2H223HHV2', 1],
   ['噩', 'HV2HV2HHV2HV2HVH', 0],
   ['噩', 'HHVHHHVHHVHHHVHH', 0],
+  ['噩', 'HV2HV2HHVV2HV2HH', 0],
   ['稅', '3HV3232VHH3V', 0],
   ['稅', '3HV323222H32', 0],
   ['嬋', 'VVHV2HV2HV2HHHV', 2],
@@ -8783,6 +8854,7 @@ var kanji = [
   ['腎', 'HV2HV2V2V2HH', 2],
   ['腎', 'VHV2HVHV2V2HH', 2],
   ['煎', '23HV2222V3222', 0],
+  ['煎', '23HVV22VV3222', 0],
   ['羨', '23HHVH2233H32', 1],
   ['詮', 'HHHHV2HV2HHVH', 0],
   ['詮', '2HHHV2HV2HHVH', 0],
@@ -8850,6 +8922,29 @@ var kanji = [
   ['沅', '223HH32', 0],
   ['侅', '3VVHV332', 1],
   ['檑', 'HV32HV22222VV2VHH', 0],
+  ['鮪', 'V2V2VHH3222H3V2HH', 3],
+  ['鮪', '3HV2VHH3222H3VVHH', 3],
+  ['轡', 'VVV32HV2HHHVVV2V32VHH', 4],
+  ['轡', 'HV2HHHVVV2V32VV2V32VHH', 4],
+  ['暲', 'V2HHVH23V2HHHV', 0],
+  ['祘', 'HHVV2HHV32', 0],
+  ['箜', '3H23H2VVH32HVH', 0],
+  ['哽', 'V2HHV2HHV2', 1],
+  ['哽', 'V2HHV2HH32', 1],
+  ['膻', 'VVHHVHV2V2HHV2HHH', 0],
+  ['脉', 'VVHH2VV32', 3],
+  ['柾', 'HV32HVHVH', 0],
+  ['亢', 'VH32', 0],
+  ['亢', 'VHV2', 0],
+  ['姁', 'V3H32V2H', 2],
+  ['儛', '3VVHHVVVVH3V2HVHV', 2],
+  ['姍', 'V3HV2VVH', 1],
+  ['檴', 'HV32HVV3V3HVHHHV2', 1],
+  ['湘', '223HV32VVHHH', 0],
+  ['阦', 'VV33V2', 3],
+  ['阦', 'VVV3332', 2],
+  ['鍠', '32HHV23H3V2HHHVHH', 0],
+  ['暝', 'V2HHVHV2HHVH32', 0],
   ['', '', 0],
   ['', '', 0],
   ['', '', 0],
@@ -8858,8 +8953,8 @@ var kanji = [
 
 /**
  * To count the number of unique characters in the above set, run the following
- * in the Developer console (F12). Last checked, there were 3566+ unique
- * characters, out of 8700+ total entries.
+ * in the Developer console (F12). Last checked, there were 3655+ unique
+ * characters, out of 8900+ total entries.
  *
  * var kanji_col1 = kanji.map(function(value,index) { return value[0]; });
  * var unique = [...new Set(kanji_col1)];
@@ -9853,9 +9948,9 @@ function directionalChangeTimer() {
       directionIsLeft = (direction > 0) ? 1 : 0;
     }
     else {
-      var direction_temp = timeX - currX;
-      var temp_test_dir = (direction_temp > 0) ? 1 : 0;
-      var direction_x_temp = Math.abs(direction_temp);
+      let direction_temp = timeX - currX;
+      let temp_test_dir = (direction_temp > 0) ? 1 : 0;
+      let direction_x_temp = Math.abs(direction_temp);
 
       if (temp_test_dir && !directionIsLeft && direction_x_temp > 6) {
         dir_count += 1;
@@ -9874,7 +9969,7 @@ function directionalChangeTimer() {
      * Update the number of stroke direction changes.
      * @type {HTMLElement}
      */
-    var directionHTMLElement = document.getElementById('jhr-direction');
+    let directionHTMLElement = document.getElementById('jhr-direction');
     if (isValidElement(directionHTMLElement)) {
       directionHTMLElement.innerHTML = dir_count;
     }
@@ -9905,18 +10000,22 @@ function isValidElement(obj) {
 /**
  * Add string character count prototype.
  * @function
- * @param {string} c
- * @returns number
+ * @param {string} c - The string whose characters we wish to count.
+ * @returns number - The number of characters in the string.
  */
 String.prototype.count = function(c) {
-  var result = 0, i = 0;
-  for(i; i < this.length; i++)
+  let result = 0, i = 0;
+  for (i; i < this.length; i++) {
     if (this[i] === c) {
       result++;
     }
+  }
   return result;
 };
 
+/**
+ * Add event listener to initiate the canvas and set event listeners on page load.
+ */
 window.addEventListener("load", function(){
   jhr_init();
 });
