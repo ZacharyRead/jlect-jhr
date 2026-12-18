@@ -100,6 +100,9 @@ h3:first-of-type {
     font-size: 7em;
     line-height: 1.3em;
 }
+#jhr-random-cjk:hover {
+    font-family: MS Mincho;
+}
 
 @media only screen and (max-width: 1100px) {
     header h1 {
